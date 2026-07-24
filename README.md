@@ -1,53 +1,210 @@
+<h1 align="center">Hi 👋, I'm Shubham Angrish</h1>
 
-# Hi, I'm Shubham Sharma 👋
+<h3 align="center">
+Mobile Application Developer | React Native Developer | Android Developer
+</h3>
 
-💻 **React Native & Android Developer | 6+ Years Experience**  
-📱 Building scalable, production-ready mobile apps | Open to **Remote Roles**  
+<p align="center">
+Building scalable Android & React Native applications with 7 years of experience.
+</p>
 
 ---
 
 ## 👨‍💻 About Me
-- 🔹 6 years of experience in Mobile App Development 
-- 🔹 Strong in **TypeScript, API Integrations, MobX, React Navigation**  
-- 🔹 4+ **live app on Play Store** 📲  
-- 🔹 Passionate about crafting **high-performance apps with great UX**  
-- 🔹 Currently preparing for **React Native Developer Interviews**  
+
+I'm a **Mobile Application Developer** with **7 years of professional experience** developing Android and React Native applications.
+
+I have experience building applications from scratch, maintaining enterprise mobile applications, and delivering production-ready features across logistics, fleet management, and business domains.
+
+I enjoy solving real-world problems through clean, scalable, and user-friendly mobile applications.
 
 ---
 
-## 🛠 Tech Stack
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MobX](https://img.shields.io/badge/MobX-FF9955?style=for-the-badge&logo=mobx&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## 🚀 Professional Highlights
+
+- 📱 7 Years of Mobile Application Development Experience
+- ⚛️ 4+ Years of React Native Development
+- 🤖 3+ Years of Native Android Development
+- 🏗️ Built an Android application from scratch
+- 🗺️ Experience with HERE Maps & Google Maps
+- 📍 Implemented Geofencing & Route Planning
+- 🔐 Built Login, OTP & JWT Authentication
+- 🔔 Firebase Cloud Messaging Integration
+- 📦 REST API Integration
+- 💾 SQLite & AsyncStorage
+- 🚀 Published Android applications on Google Play Store
+- 🤝 Worked directly with clients, Backend and DevOps teams
 
 ---
 
-## 📌 Featured Projects
+# 🛠 Tech Stack
 
-### 🛒 Grocery App (React Native)  
-Mobile app for grocery shopping with cart, GST billing & order tracking.  
-🔗 [View Repository](#)
+### Mobile
 
-### 📖 Notes App (Android)  
-Feature-rich notes app with offline sync & authentication.  
-🔗 [View Repository](#)
+- React Native
+- Android
+- Java
+- JavaScript
+- TypeScript
+- XML
+
+### State Management
+
+- MobX
+
+### Navigation
+
+- React Navigation
+
+### Networking
+
+- REST APIs
+- Axios
+- Fetch API
+
+### Maps
+
+- HERE Maps
+- Google Maps
+- Geofencing
+- Route Planning
+
+### Local Storage
+
+- SQLite
+- AsyncStorage
+- SharedPreferences
+
+### Firebase
+
+- Firebase Authentication
+- Firebase Cloud Messaging
+
+### Tools
+
+- Git
+- GitHub
+- Android Studio
+- VS Code
+- Postman
 
 ---
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamsharma&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamsharma&layout=compact&theme=tokyonight)
+# 💼 Professional Experience
+
+## Mobile Application Developer
+
+**7 Years of Experience**
+
+Worked on
+
+- Logistics Applications
+- Fleet Management Solutions
+- Fuel Management Systems
+- Business Applications
+- Expense Tracking Applications
+- Enterprise Android Applications
 
 ---
 
-## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/shubhamangrish)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ershubhamsharma@yahoo.com)
+# 📱 Featured Projects
+
+## 🚛 MyFuelDeals
+
+Enterprise logistics and fuel management application built using React Native.
+
+### Features
+
+- HERE Maps
+- Route Planning
+- Geofencing
+- Cardless Fueling
+- Fuel Savings
+- Frequent Trips
+- JWT Authentication
+- OTP Authentication
+- Push Notifications
+- REST APIs
+
+Tech Stack
+
+React Native • TypeScript • MobX • Firebase • SQLite
 
 ---
-⭐️ *"Code. Learn. Share. Repeat."*
+
+## 📖 Jatha Randhawa
+
+Android application developed completely from scratch.
+
+### Highlights
+
+- 10,000+ Google Play Store Downloads
+- SQLite Database
+- Firebase Integration
+- Java
+- XML
+- Material Design
+
+---
+
+## 📑 SnapDocs
+
+Android application for small business expense and document management.
+
+### Features
+
+- Deposit Management
+- Withdrawal Management
+- Document Upload
+- Document Viewer
+- PDF Generation
+
+---
+
+# 🌱 Currently Learning
+
+- Redux Toolkit
+- React Query
+- Performance Optimization
+- Advanced TypeScript
+- React Native New Architecture
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<!-- GitHub Stats -->
+
+<img src="https://github-readme-stats.vercel.app/api?username=ErShubhamAngrish&show_icons=true&theme=default"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ErShubhamAngrish"/>
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErShubhamAngrish&layout=compact"/>
+
+</p>
+
+---
+
+# 🤝 Connect with Me
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/shubhamangrish
+
+📧 Email
+
+ershubhamsharma@yahoo.com
+
+💻 GitHub
+
+https://github.com/ErShubhamAngrish
+
+---
+
+⭐ If you like my work, feel free to connect or collaborate!
